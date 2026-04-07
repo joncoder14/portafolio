@@ -1,0 +1,78 @@
+body{
+    background-color: rgb(255, 243, 227);
+    margin: 0;
+    background-image: url(imagenes/fondo_body.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+a:link {
+  color: rebeccapurple;
+}
+
+a:visited {
+  color: black;
+}
+
+a:hover {
+  color: rgb(255, 0, 183);
+}
+
+a:active {
+  color: brown;
+}
+
+a{
+    background-color: rgb(249, 225, 166);
+    top: 1rem;
+    left: 1rem;
+    border-radius: 1rem;
+    
+}
+
+h1{
+    text-align: center;
+    
+
+}
+
+.imagenes {
+    width: 100%;
+    max-width: 15rem;
+    height: auto;
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.imagenes:hover{
+    transform: scale(1.05);
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: black solid 1px;
+    min-height: 50vh;
+    background-image: url(imagenes/fondo_mascotas.png);
+
+}
+
+.pets{
+    display: flex;
+
+    flex: 1 1 300px;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin: 1px;
+}
+h2{
+    text-align: center;
+    border: black solid 1px;
+    border-radius: 1rem;
+    background-color: antiquewhite;
+}
+
